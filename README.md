@@ -28,8 +28,8 @@ Aplicacao web para acompanhar o saldo e organizar transacoes financeiras de form
 1. Clone o repositorio:
 
 	```bash
-	git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-	cd SEU-REPOSITORIO/frontend
+	git clone https://github.com/thiagohhh/Seu-Barriga.git
+	cd Seu-Barriga
 	```
 
 2. Instale as dependencias:
